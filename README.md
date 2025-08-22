@@ -1,4 +1,4 @@
-````markdown
+
 # Backtesting Framework
 
 This repository provides a framework to **easily iterate and test multiple trading strategies** across various securities and timeframes. It also includes tools for **visual comparison of strategy performance**.
@@ -27,7 +27,7 @@ Central location for experimental notebooks where you can explore data and test 
 ### `results/` and `results/trade_logs/`
 - **results/**: Stores the **key metrics** output by the backtest runner for each strategy, used for comparison.  
 - **results/trade_logs/**: Stores detailed trade execution logs, useful for deeper analysis.  
-These CSV files are also used to populate the **dashboard** for easy visualization.
+These CSV files are also used to populate the **dashboard** for easy visualisation.
 
 ### `strategies/`
 Contains all strategy classes.  
@@ -45,8 +45,7 @@ STRATEGY_MAP = {
     "test_strategy": TestStrategy,
     "basic_sma": BasicSMAStrategy,
 }
-````
-
+```
 ### `utils/`
 
 Contains utility classes and functions:
@@ -71,10 +70,10 @@ The main entry point for testing a strategy:
 
 ### `dashboard.py`
 
-Provides an interactive way to visualize strategy results using **Streamlit**.
+Provides an interactive way to visualise strategy results using **Streamlit**.
 
 * Displays metrics tables and trade logs.
-* Can be extended over time with new visualizations.
+* Can be extended over time with new visualisations.
 
 ---
 
@@ -108,7 +107,7 @@ end_date: "2024-12-31"
 python3 main.py
 ```
 
-5. **Visualize the dashboard**:
+5. **Visualise the dashboard**:
 
 ```bash
 streamlit run dashboard.py
@@ -117,18 +116,4 @@ streamlit run dashboard.py
 Example dashboard output:
 ![Dashboard Screenshot](image.png)
 
-```
 
----
-
-This version is:  
-- **Readable**: Clear headings and sections.  
-- **Professional**: Corrected grammar and typos.  
-- **Actionable**: Step-by-step instructions for adding strategies, running backtests, and viewing the dashboard.  
-
----
-
-If you want, I can also **add a small “Quick Start” section** at the top showing the **shortest workflow to run a strategy and view metrics**, so new users can get started in <5 minutes.  
-
-Do you want me to add that?
-```
