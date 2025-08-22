@@ -1,12 +1,12 @@
-# Python
+# Python cache
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
 
-# Jupyter
+# Jupyter checkpoints
 .ipynb_checkpoints/
 
-# Data
-data/*.csv
-!data/sample_data.csv
+# Backtest trade logs
+results/trade_logs/
+
+# Optional: ignore all other results if needed
+# results/
+results/metrics.csv
